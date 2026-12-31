@@ -10,3 +10,4 @@ https://genmaojun.github.io/ekigaku/
 - 講義25〜34と方位盤：Floating Stories「先天図・後天図とは？」、結美大学「易経3000年の歴史」、神社チャンネル「易経」の動画をもとに、史実を確かめて書き直したものです。
 - 64のエピソード、講義35〜64、八卦・十二支・年表：『説卦伝』『繋辞伝』『序卦伝』『象伝』の意訳と、Stanford Encyclopedia of Philosophy、ctext.org、Joseph Adler 訳の朱子、E. Shaughnessy の出土本研究、Kidder Smith の『左伝』研究、Ng Wai-ming の江戸の易の研究などを参考に、自分の言葉で書いたもの。言い伝えと記録は分けて表示しています。
 - 占いの道具と講義65〜67：日本易学振興協会のページ（/tool/、/how-to-zeitiku/、/rules/、/three-meanings/、/clairvoyance/）を参考に短くまとめ直したもの。写真と文章は載せず、図は自作です。
+- 日本易学振興協会の公式サイトへは、画面上の「易学協会」、講義の「易学振興協会」、辞典と八卦の各ページから開けます（リンクのみ。協会とは関係のない個人の学習用アプリです）。

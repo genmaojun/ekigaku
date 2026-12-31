@@ -40,6 +40,8 @@ input,textarea{width:100%;border:1px solid var(--line);background:var(--card);bo
 .tb{width:100%;border-collapse:collapse;text-align:center;font-size:15px;line-height:1.6}.tb th,.tb td{border-top:1px solid var(--line);padding:8px 2px}.tb th{color:var(--sub);font-size:13px;font-weight:500}.tb thead th{border:0;color:var(--ink);font-size:16px;font-weight:900;background:color-mix(in srgb,var(--e,var(--card)) 20%,var(--card))}
 .sy{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.sy button,.sy>div{display:grid;justify-items:center;gap:6px;padding:8px 2px;font-size:13px;line-height:1.35;border:1px solid var(--line);border-radius:12px;font-weight:700}.sy .hx{gap:3px;width:30px}.sy .hx i{height:4px}.sy .hx i::before,.sy .hx i::after{border-radius:1px}
 .tr{display:grid;gap:6px;text-align:center;font-size:13px;font-weight:700}.tr>div{display:grid;gap:4px}.tr span{border-radius:8px;padding:6px 0;background:color-mix(in srgb,var(--yang) 18%,var(--card))}.tr .i{background:color-mix(in srgb,var(--yin) 20%,var(--card))}.tr .z{background:var(--soft)}
+header{position:sticky;top:0;z-index:5;background:var(--bg)}h2,h3,.card{scroll-margin-top:60px}
+.kl{display:inline-flex;align-items:center;min-height:44px;padding:0 0 0 14px;color:var(--yin);font-size:14px;font-weight:700}header #streak{margin-left:auto}
 .dz{display:block;width:100%;max-height:210px;margin:8px auto 0;stroke-linecap:round}.dz .w{fill:color-mix(in srgb,#b98a2e 22%,var(--card));stroke:var(--sub);stroke-width:1.500;stroke-linejoin:round}.dz text{text-anchor:middle;font-size:14px;font-weight:700;fill:var(--ink)}.dg{display:grid;grid-template-columns:108px 1fr;gap:14px;align-items:center}.dg .dz{margin:0}
 .ep p{font-size:18px;line-height:2}.ep h3{color:var(--yang)}.kb{border-left:3px solid var(--yin);padding:2px 0 2px 14px;margin:0 0 12px}.nn summary{display:grid;grid-template-columns:1fr auto;gap:0 10px;list-style:none;line-height:1.5}.nn summary::-webkit-details-marker{display:none}.nn summary .s{grid-column:1/-1}.tg{align-self:center;font-size:12px;font-weight:700;border:1px solid currentColor;border-radius:99px;padding:0 8px}.tg.a{color:var(--ok)}.tg.b{color:var(--yin)}.tg.d{color:var(--sub)}
 details{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:700;padding:12px 0}
@@ -48,7 +50,7 @@ nav button{flex:1;border:0;background:none;border-radius:0;padding:7px 0 6px;fon
 #toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 16px;display:flex;gap:12px;align-items:center;width:max-content;max-width:92vw}#toast[hidden]{display:none}#toast button{background:none;color:inherit;border-color:currentColor;min-height:44px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
-<header><b>易学トレーナー</b><span id="streak"></span></header>
+<header><b>易学トレーナー</b><span id="streak"></span><a class="kl" href="https://www.ekigaku-shinkou-kyoukai.jp/associationprofile/" target="_blank" rel="noopener">易学協会</a></header>
 <main id="m" tabindex="-1" style="outline:0"><p>読みこんでいます。</p></main>
 <nav aria-label="メニュー"><div id="nav"></div></nav>
 <div id="toast" role="status" hidden></div>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <title>易学トレーナー</title>
-<meta name="claude:search" content="易経（I Ching）をスマホの隙間時間に学ぶアプリ。1分講義、八卦と六十四卦の4択クイズ、硬貨3枚の占い、ふりがな付きの辞典、記録帳がある。オフホワイトの画面に下メニュー、朱と青緑の爻の図。易学トレーナー、周易、八卦の暗記。">
+<meta name="claude:search" content="易経（I Ching）をスマホの隙間時間に学ぶアプリ。1分講義、八卦と六十四卦の4択クイズ、硬貨3枚の占い、ふりがな付きの辞典、記録帳がある。オフホワイトの画面に下メニュー、朱と青緑の爻の図。よもぎ倶楽部の動画207本の案内つき。易学トレーナー、周易、八卦の暗記。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
 <style>
@@ -28,8 +28,11 @@ input,textarea{width:100%;border:1px solid var(--line);background:var(--card);bo
 .bar{height:8px;background:var(--soft);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--yin)}
 .li{display:flex;gap:14px;align-items:center;width:100%;text-align:left;margin-bottom:8px;font-weight:500;line-height:1.5}.li>span{flex:1}.li b{display:block}.li em{font-style:normal;color:var(--ok);font-size:14px;font-weight:700}
 .yo{display:grid;grid-template-columns:3em 1fr;border-top:1px solid var(--line);padding:9px 0}.yo b{color:var(--sub)}.yo.on{background:var(--soft);margin-inline:-10px;padding-inline:10px;border-radius:10px}.yo.on b{color:var(--yang)}
-.seg{display:flex;gap:8px;margin-bottom:12px}.seg button{flex:1;border-radius:99px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg{display:flex;gap:8px;margin-bottom:12px}.seg button{flex:1;border-radius:99px;padding-inline:6px;font-size:15px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .coin{display:flex;gap:12px;justify-content:center;margin:12px 0}.coin span{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--yin);color:var(--yin);font-weight:900;font-size:19px}.coin .h{border-color:var(--yang);background:var(--yang);color:var(--on)}
+.vb,.tm{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:4px 14px;color:var(--yin);font-weight:700;text-decoration:none;background:var(--card)}.row>.vb{flex:1}.vb i{font-style:normal;font-size:12px;color:var(--ok);margin-left:4px}.tm{padding:4px 10px;font-size:14px;align-self:center}a:focus-visible{outline:3px solid var(--yin);outline-offset:2px}
+.yr{display:grid;grid-template-columns:1.6em 1fr auto;gap:0 8px;border-top:1px solid var(--line);padding:10px 0}.mm{display:flex;flex-wrap:wrap;gap:0 12px;font-size:14px;color:var(--sub)}.mm b{margin-left:3px}.mm .o b{color:var(--ok)}.mm .x b{color:var(--yang)}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.g3 button{padding:12px 4px;font-size:15px}.g3 b,.g3 .s{display:block;font-size:13px}.g3 b{font-size:15px}
+.vc{padding-block:4px}.vv{border-top:1px solid var(--line);margin:0;padding:11px 0;color:inherit;text-decoration:none;gap:10px}.vv small{flex:none}.vg{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:6px 0}.vg span{flex:1}.vg .vb{padding:4px 10px;font-size:14px}
 details{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:700;padding:12px 0}
 nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}nav>div{display:flex;padding-inline:4px}
 nav button{flex:1;border:0;background:none;border-radius:0;padding:7px 0 6px;font-size:13px;font-weight:500;color:var(--sub);border-top:3px solid transparent;line-height:1.3}nav button[aria-current]{color:var(--yang);font-weight:900;border-color:var(--yang)}nav svg{display:block;margin:0 auto 2px;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -40,5 +43,5 @@ nav button{flex:1;border:0;background:none;border-radius:0;padding:7px 0 6px;fon
 <main id="m" tabindex="-1" style="outline:0"><p>読みこんでいます。</p></main>
 <nav aria-label="メニュー"><div id="nav"></div></nav>
 <div id="toast" role="status" hidden></div>
-<script src="data.js"></script><script src="lessons.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="yomi.js"></script><script src="lessons.js"></script><script src="app.js"></script>
 </body></html>
